@@ -1,0 +1,107 @@
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+   
+}
+
+h3{
+    color: rgb(50, 168, 95);
+    font-weight: 750;
+    font-size: 25px;
+}
+.menu{
+    display: flex;
+    gap: 20px;
+     align-items: center;
+}
+a{
+    text-decoration: none;
+    font-size: 14px;
+    color: rgb(58, 58, 58);
+    font-weight: 400;
+}
+h1{
+    font-size: 50px;
+}
+.cart{
+    color: white;
+    background-color: rgb(50, 168, 95); 
+    width: 70px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+}
+img{
+    width: 350px;
+    border-radius: 10px;
+}
+.left{
+    width: 500px;
+}
+.stylo{
+    color: rgb(50, 168, 95);
+}
+.write{
+    margin-top: 20px;
+    color: rgb(58, 58, 58);
+    font-size: 16px;
+}
+p{
+    color: rgb(58, 58, 58);
+    font-size: 14px;
+    margin-top: 25px;
+}
+.wa{
+    color: rgb(50, 168, 95);
+    width: 120px;
+    background-color: ;
+    height: 40px;
+    border-radius: 10px ;
+    border:  1px solid rgb(50, 168, 95);
+    background-color: white;
+    
+}
+.grn{
+     color: white;
+    width: 120px;
+    background-color: rgb(50, 168, 95) ;
+    height: 40px;
+    border-radius: 10px ;
+    border: none;
+}
+.buttt{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+.card{
+    box-shadow: 0 3PX 8PX  rgb(50, 168, 95);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tex{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    align-items: center;
+    
+}
+.smart{
+    font-size: 13px;
+    color: gray;
+    margin: 0PX;
+}
+H4{
+    margin:5PX
+}
